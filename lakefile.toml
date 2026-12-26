@@ -1,0 +1,172 @@
+name = "Tammes"
+version = "0.1.0"
+defaultTargets = ["Showcase15", "Showcase15_WithProofs", "Showcase16", "Showcase16_WithProofs", "Showcase17", "Showcase17_WithProofs", "Showcase18", "Showcase18_WithProofs", "Showcase19", "Showcase19_WithProofs", "Showcase20", "Showcase20_WithProofs", "Showcase21", "Showcase21_WithProofs", "Showcase22", "Showcase22_WithProofs", "Showcase23", "Showcase23_WithProofs"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "db584cd6d46c92f209a44c0f1c829460d327499d"
+
+# The linters comment on the style of the code only. Errors and the use of `sorry` are reported as always.
+[leanOptions]
+linter.all = false
+
+# The library common to all cases: spherical triangulations, tables of angles, the search, the
+# checkers of the certificates and their soundness theorems, local uniqueness.
+[[lean_lib]]
+name = "Tammes"
+srcDir = "LeanCode"
+globs = ["Tammes.+"]
+
+# 15 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase15"
+srcDir = "Tammes-15-Points"
+
+# The same statement with its proof, which imports the libraries Tammes, N15 and N16.
+[[lean_lib]]
+name = "Showcase15_WithProofs"
+srcDir = "Tammes-15-Points"
+
+# The proof for 15 points: the modules that are stored in Tammes-15-Points/LeanCode/N15 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N15"
+srcDir = "Tammes-15-Points/LeanCode"
+globs = ["N15.+"]
+
+# 16 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase16"
+srcDir = "Tammes-16-Points"
+
+# The same statement with its proof, which imports the libraries Tammes and N16.
+[[lean_lib]]
+name = "Showcase16_WithProofs"
+srcDir = "Tammes-16-Points"
+
+# The proof for 16 points: the modules that are stored in Tammes-16-Points/LeanCode/N16 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N16"
+srcDir = "Tammes-16-Points/LeanCode"
+globs = ["N16.+"]
+
+# 17 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase17"
+srcDir = "Tammes-17-Points"
+
+# The same statement with its proof, which imports the libraries Tammes and N17.
+[[lean_lib]]
+name = "Showcase17_WithProofs"
+srcDir = "Tammes-17-Points"
+
+# The proof for 17 points: the modules that are stored in Tammes-17-Points/LeanCode/N17 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N17"
+srcDir = "Tammes-17-Points/LeanCode"
+globs = ["N17.+"]
+
+# 18 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase18"
+srcDir = "Tammes-18-Points"
+
+# The same statement with its proof, which imports the libraries Tammes and N18.
+[[lean_lib]]
+name = "Showcase18_WithProofs"
+srcDir = "Tammes-18-Points"
+
+# The proof for 18 points: the modules that are stored in Tammes-18-Points/LeanCode/N18 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N18"
+srcDir = "Tammes-18-Points/LeanCode"
+globs = ["N18.+"]
+
+# 19 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase19"
+srcDir = "Tammes-19-Points"
+
+# The same statement with its proof, which imports the libraries Tammes, N19 and N20.
+[[lean_lib]]
+name = "Showcase19_WithProofs"
+srcDir = "Tammes-19-Points"
+
+# The proof for 19 points: the modules that are stored in Tammes-19-Points/LeanCode/N19 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N19"
+srcDir = "Tammes-19-Points/LeanCode"
+globs = ["N19.+"]
+
+# 20 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase20"
+srcDir = "Tammes-20-Points"
+
+# The same statement with its proof, which imports the libraries Tammes and N20.
+[[lean_lib]]
+name = "Showcase20_WithProofs"
+srcDir = "Tammes-20-Points"
+
+# The proof for 20 points: the modules that are stored in Tammes-20-Points/LeanCode/N20 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N20"
+srcDir = "Tammes-20-Points/LeanCode"
+globs = ["N20.+"]
+
+# 21 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase21"
+srcDir = "Tammes-21-Points"
+
+# The same statement with its proof, which imports the libraries Tammes, N21 and N22.
+[[lean_lib]]
+name = "Showcase21_WithProofs"
+srcDir = "Tammes-21-Points"
+
+# The proof for 21 points: the modules that are stored in Tammes-21-Points/LeanCode/N21 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N21"
+srcDir = "Tammes-21-Points/LeanCode"
+globs = ["N21.+"]
+
+# 22 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase22"
+srcDir = "Tammes-22-Points"
+
+# The same statement with its proof, which imports the libraries Tammes and N22.
+[[lean_lib]]
+name = "Showcase22_WithProofs"
+srcDir = "Tammes-22-Points"
+
+# The proof for 22 points: the modules that are stored in Tammes-22-Points/LeanCode/N22 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N22"
+srcDir = "Tammes-22-Points/LeanCode"
+globs = ["N22.+"]
+
+# 23 points: the statement of the theorem, with Mathlib as its only import.
+[[lean_lib]]
+name = "Showcase23"
+srcDir = "Tammes-23-Points"
+
+# The same statement with its proof, which imports the libraries Tammes and N23.
+[[lean_lib]]
+name = "Showcase23_WithProofs"
+srcDir = "Tammes-23-Points"
+
+# The proof for 23 points: the modules that are stored in Tammes-23-Points/LeanCode/N23 as they are, and
+# the data modules, which unpack.py writes into this folder from the archives of Certificates.
+[[lean_lib]]
+name = "N23"
+srcDir = "Tammes-23-Points/LeanCode"
+globs = ["N23.+"]

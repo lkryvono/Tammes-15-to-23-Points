@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Showcase23",
+  "solution_module": "Showcase23_WithProofs",
+  "theorem_names": [
+    "Tammes23.tammes_23_points"
+  ],
+  "definition_names": [
+    "Tammes23.Point",
+    "Tammes23.IsConfiguration",
+    "Tammes23.angularDistance",
+    "Tammes23.leastDistance",
+    "Tammes23.IsContact",
+    "Tammes23.Congruent",
+    "Tammes23.core",
+    "Tammes23.freeRegion",
+    "Tammes23.moveFreePoint",
+    "Tammes23.IsMaximizerWithFreePoint",
+    "Tammes23.inDegrees",
+    "Tammes23.X₀",
+    "Tammes23.contacts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

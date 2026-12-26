@@ -1,0 +1,13 @@
+# The data modules of the certificates, which unpack.py writes into this folder from the archives
+# of Certificates. Every other Lean file of this folder is tracked.
+*.lean.part
+
+/CB[0-9]*.lean
+/CT[0-9]*.lean
+/C[0-9]*a.lean
+/C[0-9]*b.lean
+/C[0-9]*c.lean
+/GenC[0-9]*.lean
+/LocData.lean
+/PT[0-9]*.lean
+/T[0-9]*.lean

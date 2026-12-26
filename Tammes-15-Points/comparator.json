@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Showcase15",
+  "solution_module": "Showcase15_WithProofs",
+  "theorem_names": [
+    "Tammes15.tammes_15_points"
+  ],
+  "definition_names": [
+    "Tammes15.Point",
+    "Tammes15.IsConfiguration",
+    "Tammes15.angularDistance",
+    "Tammes15.leastDistance",
+    "Tammes15.IsContact",
+    "Tammes15.Congruent",
+    "Tammes15.AreTheTwoMaximizers",
+    "Tammes15.inDegrees",
+    "Tammes15.X₀",
+    "Tammes15.Y₀",
+    "Tammes15.contactsX",
+    "Tammes15.contactsY"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

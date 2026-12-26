@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Showcase16",
+  "solution_module": "Showcase16_WithProofs",
+  "theorem_names": [
+    "Tammes16.tammes_16_points"
+  ],
+  "definition_names": [
+    "Tammes16.Point",
+    "Tammes16.IsConfiguration",
+    "Tammes16.angularDistance",
+    "Tammes16.leastDistance",
+    "Tammes16.IsContact",
+    "Tammes16.Congruent",
+    "Tammes16.IsUniqueMaximizer",
+    "Tammes16.inDegrees",
+    "Tammes16.X₀",
+    "Tammes16.contacts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
